@@ -12,12 +12,13 @@ const OUT = "/output/entry.txt";
 
 // The sentence, beat by beat: first the stranger's own smile doing
 // something out in the world, then the very specific scene it
-// changes — a man repainting a park bench, picking the brighter
-// shade of yellow — and finally the shrug: he has no idea why.
+// changes — a bus driver holding the doors those extra four
+// seconds — then the deadpan wave like it was nothing, and finally
+// the ripple: the whole depot hears about it at lunch.
 const PARTS = [
-  "Your smile just made the man repainting the park bench",
-  "switch to the brighter shade of yellow,",
-  "and he has no idea why.",
+  "Your smile just made the bus driver wait the extra four seconds,",
+  "wave like it was nothing,",
+  "and then tell the whole depot about it at lunch.",
 ];
 const LINE = PARTS.join(" ");
 
